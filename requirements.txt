@@ -1,0 +1,21 @@
+# Python 3.10 – phiên bản đúng với môi trường .venv của nhóm
+
+# Core Data Science & Math
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+
+# Machine Learning
+scikit-learn==1.7.2
+
+# Visualization & Image Processing
+matplotlib==3.10.9
+seaborn==0.13.2
+pillow==12.3.0
+
+# Jupyter & Interactive Notebook
+ipykernel==7.3.0
+jupyter==1.1.1
+notebook==7.6.3
+nbconvert==7.17.2
+nbformat==5.11.1

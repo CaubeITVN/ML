@@ -1,0 +1,12 @@
+﻿Vấn đề,Số lượng,Tỉ lệ / ghi chú
+Giá trị thiếu (NaN) – tập huấn luyện,0,"0,00 %"
+Ảnh trùng hoàn toàn trong tập huấn luyện (số bản sao thừa),0,"0,00 %"
+Ảnh trùng nhưng khác nhãn,0,—
+"Điểm ảnh ngoài [0, 255]",0,"0,00 %"
+Nhãn ngoài 0–9,0,"0,00 %"
+Kiểu dữ liệu đặc trưng sau khi ép (OpenML trả float64),uint8,—
+Điểm ảnh luôn = 0 (tập huấn luyện 60.000 ảnh),67,"8,55 % đặc trưng"
+Ngoại lai lượng nét – IQR chung toàn tập huấn luyện,244,"0,41 %"
+Ngoại lai lượng nét – IQR tính riêng từng lớp,528,"0,88 %"
+Tỉ lệ lớp đông nhất / ít nhất (tập huấn luyện),1.24,gần cân bằng
+Ảnh kiểm tra trùng ảnh huấn luyện (rò rỉ trực tiếp),0,—

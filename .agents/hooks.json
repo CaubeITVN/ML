@@ -1,0 +1,30 @@
+{
+  "kiem-tra-vi-tri": {
+    "PreToolUse": [
+      {
+        "matcher": "write_file|edit_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -I -X utf8 hooks/kiem_tra_vi_tri.py",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  },
+  "kiem-tra-cu-phap": {
+    "PostToolUse": [
+      {
+        "matcher": "write_file|edit_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -I -X utf8 hooks/kiem_tra_cu_phap.py",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}
